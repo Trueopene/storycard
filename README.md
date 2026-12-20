@@ -22,10 +22,10 @@ what it costs and how to reach you.
 Requires Python 3.9+ and Pillow.
 
 ```bash
-pip install storycard
+pip install git+https://github.com/Trueopene/storycard.git
 ```
 
-Or from source:
+Or from a clone:
 
 ```bash
 git clone https://github.com/Trueopene/storycard.git
